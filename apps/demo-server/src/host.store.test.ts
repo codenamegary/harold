@@ -18,7 +18,7 @@ describe("host.store", () => {
     expect(rows.every((row) => row[0] === "run")).toBe(true)
     expect(rows.every((row) => row[5] === "0" && row[6] === "0")).toBe(true)
     expect(new Set(rows.map((row) => row[1]))).toEqual(
-      new Set(["opencode", "cursor", "claude-acp", "codex-acp", "gemini"]),
+      new Set(["opencode", "cursor", "claude-acp", "codex-acp", "agy"]),
     )
   })
 
@@ -144,16 +144,16 @@ describe("host.store", () => {
       now: fixedNow("2026-11-17T14:25:30Z"),
       maxRunsPerAgent: 2,
     })
-    store.connect("gemini")
-    const firstId = lines(store.logs()).find((row) => row[1] === "gemini" && row[5] === "1")?.[2]
-    store.stop("gemini")
-    store.connect("gemini")
-    const secondId = lines(store.logs()).find((row) => row[1] === "gemini" && row[5] === "1")?.[2]
-    store.stop("gemini")
-    store.connect("gemini")
-    const thirdId = lines(store.logs()).find((row) => row[1] === "gemini" && row[5] === "1")?.[2]
+    store.connect("agy")
+    const firstId = lines(store.logs()).find((row) => row[1] === "agy" && row[5] === "1")?.[2]
+    store.stop("agy")
+    store.connect("agy")
+    const secondId = lines(store.logs()).find((row) => row[1] === "agy" && row[5] === "1")?.[2]
+    store.stop("agy")
+    store.connect("agy")
+    const thirdId = lines(store.logs()).find((row) => row[1] === "agy" && row[5] === "1")?.[2]
 
-    const rows = lines(store.logs()).filter((row) => row[1] === "gemini")
+    const rows = lines(store.logs()).filter((row) => row[1] === "agy")
     expect(rows.length).toBeLessThanOrEqual(2)
     expect(rows.some((row) => row[2] === thirdId)).toBe(true)
     expect(rows.some((row) => row[2] === firstId)).toBe(false)

@@ -215,10 +215,10 @@ const initialState = (): StubState => ({
     { id: "ws_harold", label: "harold" },
   ],
   agents: [
+    { id: "agent_agy", label: "Antigravity" },
     { id: "agent_claude", label: "Claude Agent" },
     { id: "agent_codex", label: "Codex" },
     { id: "agent_cursor", label: "Cursor" },
-    { id: "agent_gemini", label: "Gemini CLI" },
     { id: STUB_AGENT_ID, label: "OpenCode" },
   ],
   selectedWorkspaceId: "",

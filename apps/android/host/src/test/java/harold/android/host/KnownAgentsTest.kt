@@ -31,9 +31,19 @@ class KnownAgentsTest {
 
     @Test
     fun catalogCoversTheMajorAcpAgents() {
-        listOf("claude-acp", "cursor", "opencode", "codex-acp", "gemini").forEach { id ->
+        listOf("claude-acp", "cursor", "opencode", "codex-acp", "agy").forEach { id ->
             assertTrue("expected known agent $id", knownAgent(id) != null)
         }
+        assertNull("expected gemini to be removed", knownAgent("gemini"))
+    }
+
+    @Test
+    fun agyCatalogEntryUsesAgyAcpCommand() {
+        val agy = knownAgent("agy")!!
+        assertEquals("Antigravity", agy.displayName)
+        assertEquals("agy", agy.binaryName)
+        assertEquals(listOf("agy", "acp"), agy.command)
+        assertTrue(agy.popular)
     }
 
     @Test
@@ -54,9 +64,10 @@ class KnownAgentsTest {
     @Test
     fun presenceProbeAsksAboutEveryKnownBinary() {
         val script = presenceProbeScript()
-        listOf("cursor-agent", "opencode", "claude").forEach { binary ->
+        listOf("cursor-agent", "opencode", "claude", "agy").forEach { binary ->
             assertTrue(script.contains(binary))
         }
+        assertFalse(script.contains("'gemini'"))
     }
 
     @Test

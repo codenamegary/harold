@@ -23,7 +23,7 @@ apksigner verify --print-certs harold-android-<version>.apk
 
 ## Using Harold
 
-You need a machine you can reach with SSH that runs an ACP-compatible coding agent. Use an agent you already trust. OpenCode, Claude Code, Gemini CLI, and more all speak ACP.
+You need a machine you can reach with SSH that runs an ACP-compatible coding agent. Use an agent you already trust. OpenCode, Claude Code, Antigravity, and more all speak ACP.
 
 Host requirements:
 

@@ -49,7 +49,7 @@ export const AGENT_NAMES: Record<string, string> = {
   "claude-acp": "Claude Agent",
   "codex-acp": "Codex",
   cursor: "Cursor",
-  gemini: "Gemini CLI",
+  agy: "Antigravity",
 }
 
 export const AGENT_BINARIES: Record<string, string> = {
@@ -57,7 +57,7 @@ export const AGENT_BINARIES: Record<string, string> = {
   "claude-acp": "/usr/local/bin/claude",
   "codex-acp": "/usr/local/bin/codex-acp",
   cursor: "/usr/local/bin/cursor-agent",
-  gemini: "/usr/local/bin/gemini",
+  agy: "/usr/local/bin/agy",
 }
 
 const INITIAL_SETTINGS_JS = `const STORAGE_KEY = "cat-screensaver.settings"
@@ -206,9 +206,9 @@ export const seedVfsAndRepos = (vfs: VfsStore): ReadonlyArray<VirtualRepoConfig>
       updatedAt: now,
     },
     {
-      id: "gemini",
+      id: "agy",
       displayName: null,
-      path: "/usr/local/bin/gemini",
+      path: "/usr/local/bin/agy",
       args: ["acp"],
       binDir: null,
       enabled: true,
