@@ -1,5 +1,17 @@
 # Changelog
 
+## [4.8.0](https://github.com/codenamegary/harold/compare/harold-android-v4.7.0...harold-android-v4.8.0) (2026-12-09)
+
+
+### Features
+
+* **host:** replace Gemini CLI with Antigravity (agy) ([#544](https://github.com/codenamegary/harold/issues/544)) ([b3ed1ce](https://github.com/codenamegary/harold/commit/b3ed1ceb5435148aafc36a799f609a959993f854))
+
+
+### Bug Fixes
+
+* **android:** make the light theme readable ([#542](https://github.com/codenamegary/harold/issues/542)) ([710e523](https://github.com/codenamegary/harold/commit/710e5234f9023525c930d0304db3016e4fcaa9ff))
+
 ## [4.7.0](https://github.com/codenamegary/harold/compare/harold-android-v4.6.1...harold-android-v4.7.0) (2026-11-20)
 
 
