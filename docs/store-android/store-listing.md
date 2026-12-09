@@ -49,7 +49,7 @@ WHAT YOU CAN DO
 
 BUILT FOR YOUR OWN AGENTS
 
-Harold works with any agent that speaks the Agent Client Protocol (ACP). Use the agents you already trust, including Cursor, Claude, Codex, OpenCode, Gemini CLI, GitHub Copilot, goose, and more. Harold does not bundle a model or an agent. It runs them on your machines over SSH.
+Harold works with any agent that speaks the Agent Client Protocol (ACP). Use the agents you already trust, including Cursor, Claude, Codex, OpenCode, Antigravity, GitHub Copilot, goose, and more. Harold does not bundle a model or an agent. It runs them on your machines over SSH.
 
 HOW IT WORKS
 

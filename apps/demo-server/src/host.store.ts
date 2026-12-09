@@ -70,7 +70,7 @@ const SEEDED_RUNS: Record<string, ReadonlyArray<DemoLogRun>> = {
   cursor: [{ id: "20261109T223000Z-000003", outBytes: 73_000, errBytes: 0 }],
   "claude-acp": [{ id: "20261109T211000Z-000004", outBytes: 31_000, errBytes: 0 }],
   "codex-acp": [{ id: "20261108T180000Z-000005", outBytes: 12_000, errBytes: 0 }],
-  gemini: [{ id: "20261108T170000Z-000006", outBytes: 8_000, errBytes: 0 }],
+  agy: [{ id: "20261108T170000Z-000006", outBytes: 8_000, errBytes: 0 }],
 }
 
 const SEEDED_USAGE: Record<string, ReadonlyArray<DemoUsage>> = {

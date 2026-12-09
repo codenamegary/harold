@@ -48,6 +48,14 @@ val KNOWN_AGENTS: List<KnownAgent> = listOf(
         command = listOf("npx", "-y", "agoragentic-mcp@1.3.0", "acp"),
     ),
     KnownAgent(
+        id = "agy",
+        displayName = "Antigravity",
+        description = "Google's Antigravity CLI.",
+        binaryName = "agy",
+        command = listOf("agy", "acp"),
+        popular = true,
+    ),
+    KnownAgent(
         id = "amp-acp",
         displayName = "Amp",
         description = "Sourcegraph Amp.",
@@ -169,14 +177,6 @@ val KNOWN_AGENTS: List<KnownAgent> = listOf(
         description = "Fast-agent's ACP mode.",
         binaryName = "fast-agent-acp",
         command = listOf("fast-agent-acp"),
-    ),
-    KnownAgent(
-        id = "gemini",
-        displayName = "Gemini CLI",
-        description = "Google's Gemini CLI.",
-        binaryName = "gemini",
-        command = listOf("gemini", "acp"),
-        popular = true,
     ),
     KnownAgent(
         id = "github-copilot-cli",

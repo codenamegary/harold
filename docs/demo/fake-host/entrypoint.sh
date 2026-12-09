@@ -131,7 +131,7 @@ write_agent opencode opencode
 write_agent claude claude-acp
 write_agent codex-acp codex-acp
 write_agent cursor-agent cursor
-write_agent gemini gemini
+write_agent agy agy
 
 install -o root -g root -m 0755 "$DEMO_HOME/tools/gh" /usr/local/bin/gh
 

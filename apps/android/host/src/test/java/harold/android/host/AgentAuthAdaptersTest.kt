@@ -101,5 +101,6 @@ class AgentAuthAdaptersTest {
     fun hostLoginInstructionsNameTheHostCli() {
         assertTrue(hostLoginInstructions("claude-acp").contains("claude"))
         assertTrue(hostLoginInstructions("cursor").contains("cursor-agent"))
+        assertTrue(hostLoginInstructions("agy", "Antigravity").contains("agy"))
     }
 }

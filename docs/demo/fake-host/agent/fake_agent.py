@@ -31,7 +31,7 @@ AGENT_NAMES = {
     "claude-acp": "Claude Agent",
     "codex-acp": "Codex",
     "cursor": "Cursor",
-    "gemini": "Gemini CLI",
+    "agy": "Antigravity",
 }
 
 CHAR_DELAY = float(os.environ.get("HAROLD_FAKE_CHAR_DELAY", "0.012"))

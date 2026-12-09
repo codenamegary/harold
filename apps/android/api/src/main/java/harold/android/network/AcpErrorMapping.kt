@@ -35,6 +35,7 @@ fun isAcpSessionGoneError(code: Int?, message: String?): Boolean {
  */
 fun hostLoginInstructions(agentId: AgentId, displayName: String? = null): String {
     val command = when (agentId) {
+        "agy" -> "agy"
         "claude-acp" -> "claude"
         "cursor" -> "cursor-agent"
         else -> displayName ?: agentId
